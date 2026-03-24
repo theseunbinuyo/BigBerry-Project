@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BIGBERRY Designs Studio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="pre-logo">BIGBERRY</div>
+    <div class="pre-line"></div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-logo">BIGBERRY</div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#bookings" class="nav-link">Book</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="#client-area" class="btn-client"><i class="fa fa-user"></i> Client Area</a>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" class="mob-link">Home</a></li>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#bookings" class="mob-link">Bookings</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+      <li><a href="#client-area" class="mob-link">Client Area</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="hero-img img1 active"></div>
+      <div class="hero-img img2"></div>
+      <div class="hero-img img3"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-sub reveal">Interior Design Studio — Est. 2012</p>
+      <h1 class="hero-title reveal">We Craft<br/><em>Spaces That</em><br/>Tell Stories</h1>
+      <p class="hero-desc reveal">Transforming interiors into timeless experiences.<br/>Luxury design tailored to your vision.</p>
+      <div class="hero-cta reveal">
+        <a href="#bookings" class="btn-primary">Book Consultation</a>
+        <a href="#projects" class="btn-ghost">View Projects</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-dots">
+      <span class="dot active" data-idx="0"></span>
+      <span class="dot" data-idx="1"></span>
+      <span class="dot" data-idx="2"></span>
+    </div>
+  </section>
+
+  <!-- STATS TICKER -->
+  <section class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item"><span class="stat-num" data-target="340">0</span><span>+</span><p>Projects Done</p></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item"><span class="stat-num" data-target="12">0</span><span>+</span><p>Years Experience</p></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item"><span class="stat-num" data-target="98">0</span><span>%</span><p>Client Satisfaction</p></div>
+      <div class="stat-divider"></div>
+      <div class="stat-item"><span class="stat-num" data-target="24">0</span><span></span><p>Design Awards</p></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about section-pad">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main reveal-left">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&q=80" alt="Living Room Design"/>
+          </div>
+          <div class="about-img-accent reveal-left" style="animation-delay:.2s">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb3?w=300&q=80" alt="Bedroom Design"/>
+          </div>
+          <div class="about-badge">
+            <span>5</span>
+            <p>Years of Excellence</p>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <p class="section-label">Who We Are</p>
+          <h2 class="section-title">Design is<br/><em>Our Language</em></h2>
+          <p>HAVEN is a full-service interior design studio committed to creating spaces that balance beauty, functionality, and personal expression. We believe every room has a story waiting to be told.</p>
+          <p>Our team of award-winning designers approaches each project with fresh eyes, meticulous attention to detail, and a deep understanding of how people live and move through space.</p>
+          <ul class="about-features">
+            <li><i class="fa fa-check-circle"></i> Bespoke Design Concepts</li>
+            <li><i class="fa fa-check-circle"></i> Full Project Management</li>
+            <li><i class="fa fa-check-circle"></i> Luxury Procurement</li>
+            <li><i class="fa fa-check-circle"></i> 3D Visualization & Renders</li>
+          </ul>
+          <a href="#bookings" class="btn-primary">Start Your Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services section-pad">
+    <div class="container">
+      <div class="section-head center">
+        <p class="section-label">What We Offer</p>
+        <h2 class="section-title">Our <em>Services</em></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal" style="--d:0s">
+          <div class="service-icon"><i class="fa fa-couch"></i></div>
+          <h3>Residential Design</h3>
+          <p>Complete transformation of homes, apartments, and private residences from concept to completion.</p>
+          <a href="#bookings" class="service-link">Book Now <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card reveal" style="--d:.1s">
+          <div class="service-icon"><i class="fa fa-building"></i></div>
+          <h3>Commercial Spaces</h3>
+          <p>Offices, hotels, restaurants, and retail spaces designed to inspire and perform.</p>
+          <a href="#bookings" class="service-link">Book Now <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card reveal" style="--d:.2s">
+          <div class="service-icon"><i class="fa fa-cube"></i></div>
+          <h3>3D Visualization</h3>
+          <p>Photorealistic renders and walkthroughs so you can see your space before it's built.</p>
+          <a href="#bookings" class="service-link">Book Now <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card reveal" style="--d:.3s">
+          <div class="service-icon"><i class="fa fa-paint-brush"></i></div>
+          <h3>Color Consulting</h3>
+          <p>Expert guidance on palettes, materials, textures, and finishes for any space.</p>
+          <a href="#bookings" class="service-link">Book Now <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card reveal" style="--d:.4s">
+          <div class="service-icon"><i class="fa fa-shopping-bag"></i></div>
+          <h3>Furniture Sourcing</h3>
+          <p>Curated procurement of bespoke and luxury furniture from global suppliers.</p>
+          <a href="#bookings" class="service-link">Book Now <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card reveal" style="--d:.5s">
+          <div class="service-icon"><i class="fa fa-ruler-combined"></i></div>
+          <h3>Space Planning</h3>
+          <p>Optimizing flow, function, and aesthetics for every square foot of your space.</p>
+          <a href="#bookings" class="service-link">Book Now <i class="fa fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects section-pad">
+    <div class="container">
+      <div class="section-head center">
+        <p class="section-label">Portfolio</p>
+        <h2 class="section-title">Projects <em>Done</em></h2>
+      </div>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="residential">Residential</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+        <button class="filter-btn" data-filter="hospitality">Hospitality</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        <div class="proj-card reveal" data-cat="residential">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500&q=80" alt="Modern Living Room"/>
+          <div class="proj-overlay">
+            <span class="proj-cat">Residential</span>
+            <h3>The Meridian Penthouse</h3>
+            <p>Lagos, Nigeria · 2024</p>
+            <a href="#" class="proj-view" onclick="openProject(event, 'The Meridian Penthouse', 'A stunning 5-bedroom penthouse in Victoria Island featuring custom millwork, imported Italian marble, and bespoke lighting.', 'residential')">View Project</a>
+          </div>
+        </div>
+        <div class="proj-card reveal" data-cat="commercial" style="--d:.1s">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=500&q=80" alt="Modern Office"/>
+          <div class="proj-overlay">
+            <span class="proj-cat">Commercial</span>
+            <h3>Zenith HQ Offices</h3>
+            <p>Abuja, Nigeria · 2024</p>
+            <a href="#" class="proj-view" onclick="openProject(event, 'Zenith HQ Offices', 'A 12-floor corporate headquarters reimagined with biophilic design principles, open collaboration zones, and executive suites.', 'commercial')">View Project</a>
+          </div>
+        </div>
+        <div class="proj-card reveal" data-cat="hospitality" style="--d:.2s">
+          <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=500&q=80" alt="Luxury Hotel"/>
+          <div class="proj-overlay">
+            <span class="proj-cat">Hospitality</span>
+            <h3>Casa Velvet Boutique</h3>
+            <p>Port Harcourt · 2023</p>
+            <a href="#" class="proj-view" onclick="openProject(event, 'Casa Velvet Boutique', 'A 32-room boutique hotel concept blending Afro-contemporary design with European luxury finishes.', 'hospitality')">View Project</a>
+          </div>
+        </div>
+        <div class="proj-card reveal" data-cat="residential" style="--d:.3s">
+          <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=500&q=80" alt="Luxury Bedroom"/>
+          <div class="proj-overlay">
+            <span class="proj-cat">Residential</span>
+            <h3>Lekki Villa Retreat</h3>
+            <p>Lagos, Nigeria · 2023</p>
+            <a href="#" class="proj-view" onclick="openProject(event, 'Lekki Villa Retreat', 'A full-home transformation with wellness focus — featuring a spa bathroom, reading nook, and bespoke kitchen.', 'residential')">View Project</a>
+          </div>
+        </div>
+        <div class="proj-card reveal" data-cat="commercial" style="--d:.4s">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=500&q=80" alt="Restaurant"/>
+          <div class="proj-overlay">
+            <span class="proj-cat">Commercial</span>
+            <h3>Noir Restaurant & Bar</h3>
+            <p>Lagos, Nigeria · 2023</p>
+            <a href="#" class="proj-view" onclick="openProject(event, 'Noir Restaurant & Bar', 'A sultry fine-dining experience using dramatic dark tones, custom banquettes, and hand-crafted lighting installations.', 'commercial')">View Project</a>
+          </div>
+        </div>
+        <div class="proj-card reveal" data-cat="residential" style="--d:.5s">
+          <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=500&q=80" alt="Kitchen Design"/>
+          <div class="proj-overlay">
+            <span class="proj-cat">Residential</span>
+            <h3>The Ivory Kitchen</h3>
+            <p>Ikoyi, Nigeria · 2022</p>
+            <a href="#" class="proj-view" onclick="openProject(event, 'The Ivory Kitchen', 'Award-winning kitchen redesign featuring custom cabinetry, waterfall island, and integrated smart-home features.', 'residential')">View Project</a>
+          </div>
+        </div>
+      </div>
+      <div class="center" style="margin-top:3rem">
+        <a href="#" class="btn-ghost">View All Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section-pad">
+    <div class="container">
+      <div class="section-head center">
+        <p class="section-label">Client Reviews</p>
+        <h2 class="section-title">What Clients <em>Say</em></h2>
+      </div>
+      <div class="testi-slider" id="testiSlider">
+        <div class="testi-card active">
+          <div class="testi-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+          <p>"BIGBERRY completely transformed our home. The attention to detail was extraordinary — every material, every texture, every piece of furniture was chosen with such care. We couldn't be happier."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/60?img=47" alt="Client"/>
+            <div><strong>Adaeze Okonkwo</strong><span>Homeowner, Victoria Island</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+          <p>"Our office redesign was seamless. HAVEN handled everything from concept to installation, and the result has genuinely improved our team's productivity and how clients perceive our brand."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/60?img=12" alt="Client"/>
+            <div><strong>Emeka Chukwu</strong><span>CEO, Emtech Holdings</span></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <p>"The boutique hotel project exceeded our expectations. Guests consistently comment on the ambiance. HAVEN created an experience, not just a space. Worth every naira invested."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/60?img=25" alt="Client"/>
+            <div><strong>Funmi Adeyemi</strong><span>Director, Casa Velvet Hotels</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-controls">
+        <button id="testiPrev"><i class="fa fa-chevron-left"></i></button>
+        <div class="testi-dots" id="testiDots">
+          <span class="tdot active"></span>
+          <span class="tdot"></span>
+          <span class="tdot"></span>
+        </div>
+        <button id="testiNext"><i class="fa fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKINGS -->
+  <section id="bookings" class="bookings section-pad">
+    <div class="container">
+      <div class="section-head center">
+        <p class="section-label">Get Started</p>
+        <h2 class="section-title">Book a <em>Consultation</em></h2>
+        <p class="section-sub">Schedule your free 30-minute design consultation with our team.</p>
+      </div>
+      <div class="booking-grid">
+        <div class="booking-info reveal-left">
+          <h3>Why Book With Us?</h3>
+          <ul class="booking-perks">
+            <li><i class="fa fa-clock"></i><div><strong>Free 30-min Consultation</strong><p>No obligations. Let's understand your vision first.</p></div></li>
+            <li><i class="fa fa-palette"></i><div><strong>Personalized Proposals</strong><p>Custom design concepts delivered within 5 business days.</p></div></li>
+            <li><i class="fa fa-shield-alt"></i><div><strong>Transparent Pricing</strong><p>No hidden fees. Clear milestones. Secure contracts.</p></div></li>
+            <li><i class="fa fa-headset"></i><div><strong>Dedicated Project Manager</strong><p>One point of contact from start to final reveal.</p></div></li>
+          </ul>
+        </div>
+        <form class="booking-form reveal-right" id="bookingForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" id="bk-name" placeholder="Your full name" required/>
+            </div>
+            <div class="form-group">
+              <label>Email Address *</label>
+              <input type="email" id="bk-email" placeholder="your@email.com" required/>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" id="bk-phone" placeholder="+234 000 0000"/>
+            </div>
+            <div class="form-group">
+              <label>Service Type *</label>
+              <select id="bk-service" required>
+                <option value="">Select a service</option>
+                <option>Residential Design</option>
+                <option>Commercial Spaces</option>
+                <option>3D Visualization</option>
+                <option>Color Consulting</option>
+                <option>Furniture Sourcing</option>
+                <option>Space Planning</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Preferred Date *</label>
+              <input type="date" id="bk-date" required/>
+            </div>
+            <div class="form-group">
+              <label>Preferred Time *</label>
+              <select id="bk-time" required>
+                <option value="">Select time</option>
+                <option>9:00 AM</option>
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>3:00 PM</option>
+                <option>4:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full">
+            <label>Project Details</label>
+            <textarea id="bk-details" placeholder="Tell us about your space, budget range, timeline, and any inspiration..." rows="4"></textarea>
+          </div>
+          <div class="form-group full">
+            <label>Budget Range</label>
+            <div class="budget-options">
+              <label class="budget-opt"><input type="radio" name="budget" value="Below ₦500k"/> Below ₦500k</label>
+              <label class="budget-opt"><input type="radio" name="budget" value="₦500k–₦2M"/> ₦500k–₦2M</label>
+              <label class="budget-opt"><input type="radio" name="budget" value="₦2M–₦10M"/> ₦2M–₦10M</label>
+              <label class="budget-opt"><input type="radio" name="budget" value="₦10M+"/> ₦10M+</label>
+            </div>
+          </div>
+          <button type="submit" class="btn-primary full-w">Confirm Booking <i class="fa fa-arrow-right"></i></button>
+          <p class="form-note"><i class="fa fa-lock"></i> Your information is confidential and secure.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT AREA -->
+  <section id="client-area" class="client-area section-pad">
+    <div class="container">
+      <div class="section-head center">
+        <p class="section-label">Portal</p>
+        <h2 class="section-title">Client <em>Area</em></h2>
+        <p class="section-sub">Access your project files, timelines, invoices and more.</p>
+      </div>
+      <div class="client-tabs">
+        <button class="ctab active" data-tab="login">Sign In</button>
+        <button class="ctab" data-tab="register">New Client</button>
+        <button class="ctab" data-tab="track">Track Project</button>
+      </div>
+
+      <!-- LOGIN -->
+      <div class="client-panel active" id="tab-login">
+        <form class="auth-form" id="loginForm">
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="lg-email" placeholder="client@email.com" required/>
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <div class="pass-wrap">
+              <input type="password" id="lg-pass" placeholder="••••••••" required/>
+              <button type="button" class="toggle-pass" onclick="togglePass('lg-pass',this)"><i class="fa fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="form-check">
+            <label><input type="checkbox"/> Remember me</label>
+            <a href="#" class="forgot-link">Forgot password?</a>
+          </div>
+          <button type="submit" class="btn-primary full-w">Sign In</button>
+        </form>
+      </div>
+
+      <!-- REGISTER -->
+      <div class="client-panel" id="tab-register">
+        <form class="auth-form" id="registerForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="First name" required/>
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Last name" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com" required/>
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+234"/>
+          </div>
+          <div class="form-group">
+            <label>Create Password</label>
+            <div class="pass-wrap">
+              <input type="password" id="reg-pass" placeholder="Min 8 characters" required/>
+              <button type="button" class="toggle-pass" onclick="togglePass('reg-pass',this)"><i class="fa fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Project Reference (if any)</label>
+            <input type="text" placeholder="e.g. HVN-2024-001"/>
+          </div>
+          <button type="submit" class="btn-primary full-w">Create Account</button>
+        </form>
+      </div>
+
+      <!-- TRACK PROJECT -->
+      <div class="client-panel" id="tab-track">
+        <form class="auth-form" id="trackForm">
+          <div class="form-group">
+            <label>Project Reference Number</label>
+            <input type="text" id="track-ref" placeholder="e.g. HVN-2024-001" required/>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="track-email" placeholder="your@email.com" required/>
+          </div>
+          <button type="submit" class="btn-primary full-w">Track Project</button>
+        </form>
+        <div class="track-result hidden" id="trackResult">
+          <div class="track-header">
+            <span class="track-ref-display">HVN-2024-007</span>
+            <span class="track-status in-progress">In Progress</span>
+          </div>
+          <p class="track-title">The Meridian Penthouse — Victoria Island</p>
+          <div class="progress-steps">
+            <div class="step done"><div class="step-dot"><i class="fa fa-check"></i></div><span>Consultation</span></div>
+            <div class="step done"><div class="step-dot"><i class="fa fa-check"></i></div><span>Concept Design</span></div>
+            <div class="step active"><div class="step-dot">3</div><span>Procurement</span></div>
+            <div class="step"><div class="step-dot">4</div><span>Installation</span></div>
+            <div class="step"><div class="step-dot">5</div><span>Final Reveal</span></div>
+          </div>
+          <div class="track-docs">
+            <h4>Documents</h4>
+            <div class="doc-row"><i class="fa fa-file-pdf"></i> Design Brief v2.pdf <a href="#">Download</a></div>
+            <div class="doc-row"><i class="fa fa-file-image"></i> 3D Renders Batch 1.zip <a href="#">Download</a></div>
+            <div class="doc-row"><i class="fa fa-file-invoice"></i> Invoice #INV-2024-007.pdf <a href="#">Download</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section-pad">
+    <div class="container">
+      <div class="section-head center">
+        <p class="section-label">Reach Out</p>
+        <h2 class="section-title">Contact <em>Us</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-card">
+            <i class="fa fa-map-marker-alt"></i>
+            <div>
+              <strong>Studio Address</strong>
+              <p>14B Adeola Odeku Street,<br/>Victoria Island, Lagos, Nigeria</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fa fa-phone-alt"></i>
+            <div>
+              <strong>Phone</strong>
+              <p>+234 801 234 5678<br/>+234 901 234 5678</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fa fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <p>hello@havenstudio.ng<br/>projects@havenstudio.ng</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <i class="fa fa-clock"></i>
+            <div>
+              <strong>Studio Hours</strong>
+              <p>Mon – Fri: 9:00 AM – 6:00 PM<br/>Sat: 10:00 AM – 3:00 PM</p>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" title="Pinterest"><i class="fab fa-pinterest"></i></a>
+            <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" title="Houzz"><i class="fab fa-houzz"></i></a>
+          </div>
+        </div>
+        <form class="contact-form reveal-right" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" id="ct-name" placeholder="Your name" required/>
+            </div>
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" id="ct-email" placeholder="your@email.com" required/>
+            </div>
+          </div>
+          <div class="form-group full">
+            <label>Subject</label>
+            <input type="text" id="ct-subject" placeholder="What's this about?"/>
+          </div>
+          <div class="form-group full">
+            <label>Message *</label>
+            <textarea id="ct-message" rows="5" placeholder="Tell us how we can help you..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-w">Send Message <i class="fa fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div>
+          <h3>Stay Inspired</h3>
+          <p>Design tips, project reveals, and exclusive offers — straight to your inbox.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Enter your email address" required/>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">BIGBERRY</div>
+          <p>Crafting spaces that tell stories. Your vision, elevated.</p>
+          <div class="footer-socials">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-pinterest"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#bookings">Bookings</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Residential Design</a></li>
+            <li><a href="#">Commercial Spaces</a></li>
+            <li><a href="#">3D Visualization</a></li>
+            <li><a href="#">Color Consulting</a></li>
+            <li><a href="#">Furniture Sourcing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>14B Adeola Odeku St, VI Lagos</li>
+            <li>hello@bigberry.ng</li>
+            <li>+234 801 234 5678</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 BIGBERRY Designs Studio. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT MODAL -->
+  <div class="modal-overlay" id="projectModal">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose"><i class="fa fa-times"></i></button>
+      <span class="modal-cat" id="modalCat">Residential</span>
+      <h2 id="modalTitle">Project Title</h2>
+      <p id="modalDesc">Description here.</p>
+      <a href="#bookings" class="btn-primary" onclick="closeModal()">Start Similar Project</a>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"><i class="fa fa-check-circle"></i> <span id="toastMsg"></span></div>
+
+  <!-- BACK TO TOP -->
+  <button class="back-top" id="backTop" title="Back to top"><i class="fa fa-arrow-up"></i></button>
+
+  <!-- CHAT WIDGET -->
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-bubble" id="chatBubble">
+      <i class="fa fa-comment-dots"></i>
+      <span class="chat-badge">1</span>
+    </div>
+    <div class="chat-box" id="chatBox">
+      <div class="chat-head">
+        <div><strong>BIGBERRY</strong><span>Typically replies in minutes</span></div>
+        <button onclick="toggleChat()"><i class="fa fa-times"></i></button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-msg bot">👋 Hi! Welcome to BIGBERRY. How ]an we help you today?</div>
+        <div class="chat-quick-replies">
+          <button onclick="quickReply('Book a consultation')">Book a consultation</button>
+          <button onclick="quickReply('View our projects')">View projects</button>
+          <button onclick="quickReply('Get pricing info')">Get pricing</button>
+        </div>
+      </div>
+      <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type a message..."/>
+        <button onclick="sendChat()"><i class="fa fa-paper-plane"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
